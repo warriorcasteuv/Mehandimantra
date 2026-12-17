@@ -31,6 +31,12 @@ footer{border-radius:24px 24px 0 0}
 .doorstep-callout strong,.doorstep-callout span{display:block}
 .doorstep-callout strong{color:var(--maroon);font-size:.95rem}
 .doorstep-callout span{margin-top:.15rem;color:var(--muted);font-size:.8rem}
+html{overflow-x:clip}
+@media(max-width:900px){
+#root{width:100%;min-width:0}
+main,section,footer,.hero-copy,.split>*,.why>*,.location-page>*,.contact-layout>*,footer>div,.grid>*{min-width:0}
+.contact-actions .button,footer .button{min-width:0;white-space:normal}
+}
 @media(max-width:900px){
 header{position:relative;z-index:21}
 nav{top:100%;max-height:calc(100vh - 68px);max-height:calc(100dvh - 68px);overflow-y:auto}
