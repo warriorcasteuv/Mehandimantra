@@ -54,3 +54,34 @@ body{padding-bottom:calc(57px + env(safe-area-inset-bottom))}
 .doorstep-callout strong{font-size:.88rem}
 .doorstep-callout span{font-size:.76rem}
 }
+.booking-process{max-width:none;padding:5rem max(calc((100% - 1175px)/2),2rem);background:linear-gradient(130deg,#fff3d4,#fffaf0)}
+.booking-process-heading{max-width:760px;margin:0 auto 2rem;text-align:center}
+.booking-process-heading h2{margin-bottom:.8rem}
+.booking-process-heading>p:last-child{max-width:650px;margin:0 auto;color:var(--muted)}
+.booking-steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.9rem;max-width:1175px;margin:2.2rem auto 0;padding:0;list-style:none}
+.booking-steps>li{display:flex;flex-direction:column;align-items:flex-start;gap:.7rem;min-width:0;padding:1.15rem;border:1px solid var(--line);border-radius:16px;background:#fffdf8;box-shadow:0 6px 16px #2b110d0b}
+.booking-step-number{display:grid;place-items:center;width:2.1rem;height:2.1rem;border-radius:50%;background:var(--maroon);color:#fff;font-size:.82rem;font-weight:700}
+.booking-payment-tag{border-radius:999px;padding:.35rem .55rem;background:#fff0c8;color:var(--maroon);font-size:.68rem;font-weight:700;letter-spacing:.07em}
+.booking-steps h3{margin:0;color:var(--ink);font-size:1.08rem}
+.booking-steps p{margin:0;font-size:.84rem}
+.booking-refund{max-width:1175px;margin:1.2rem auto 0;padding:1.2rem 1.4rem;border:1px solid var(--line);border-left:4px solid var(--saffron);border-radius:14px;background:#fffdf8}
+.booking-refund h3{margin:0 0 .45rem;font-size:1.12rem}
+.booking-refund p{margin:0;font-size:.9rem}
+@media(max-width:900px){
+.booking-process{padding:4rem 2rem}
+.booking-steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:560px){
+.booking-process{padding:4rem 1.25rem}
+.booking-steps{grid-template-columns:minmax(0,1fr)}
+.booking-steps>li{display:grid;grid-template-columns:2.1rem minmax(0,1fr);align-items:start;gap:.45rem .8rem}
+.booking-step-number{grid-column:1}
+.booking-steps>li:not(.has-payment) .booking-step-number{grid-row:1 / span 2}
+.booking-steps>li.has-payment .booking-step-number{grid-row:1 / span 3}
+.booking-steps>li:not(.has-payment) h3{grid-column:2;grid-row:1}
+.booking-steps>li:not(.has-payment) p{grid-column:2;grid-row:2}
+.booking-steps>li.has-payment .booking-payment-tag{grid-column:2;grid-row:1;justify-self:start}
+.booking-steps>li.has-payment h3{grid-column:2;grid-row:2}
+.booking-steps>li.has-payment p{grid-column:2;grid-row:3}
+.booking-refund{padding:1rem}
+}
