@@ -26,3 +26,17 @@ footer{border-radius:24px 24px 0 0}
 .royal>.photo-needed{width:100%;height:500px}
 .gallery-grid .photo-needed{width:100%;min-height:190px;aspect-ratio:1/1}
 .lightbox>.photo-needed{width:min(90vw,600px);height:min(78vh,600px)}
+@media(max-width:900px){
+header{position:relative;z-index:21}
+nav{top:100%;max-height:calc(100vh - 68px);max-height:calc(100dvh - 68px);overflow-y:auto}
+}
+@media(max-width:560px){
+#root{background-attachment:scroll}
+.grid>*{min-width:0}
+.crumb{flex-wrap:wrap}
+.card-actions{gap:.65rem;flex-wrap:wrap}
+.location-grid>a,.location-grid span{min-width:0}
+.location-grid span{overflow-wrap:anywhere}
+.sticky{padding-bottom:calc(.5rem + env(safe-area-inset-bottom))}
+body{padding-bottom:calc(57px + env(safe-area-inset-bottom))}
+}

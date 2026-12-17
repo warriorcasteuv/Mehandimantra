@@ -1,6 +1,7 @@
 node_modules/
 dist/
 .vercel/
+README.md
 .env
 .env.*
 !.env.example
